@@ -1,0 +1,37 @@
+2025-11-30 03:40:20 | INFO     | ============================================================
+2025-11-30 03:40:20 | INFO     | ANTRIAN BOT STARTED
+2025-11-30 03:40:20 | INFO     | Time: 2025-11-30 03:40:20
+2025-11-30 03:40:20 | INFO     | ============================================================
+2025-11-30 03:40:20 | INFO     | Users to process: 1
+2025-11-30 03:40:20 | INFO     | Locations to process: 1
+2025-11-30 03:40:23 | INFO     | WebDriver initialized successfully
+2025-11-30 03:40:23 | INFO     | ============================================================
+2025-11-30 03:40:23 | INFO     | Processing: user1@email.com -> Lokasi A
+2025-11-30 03:40:23 | INFO     | ============================================================
+2025-11-30 03:40:23 | INFO     | Attempting login for: user1@email.com
+2025-11-30 03:40:24 | DEBUG    | Waiting 3.5 seconds...
+2025-11-30 03:41:30 | ERROR    | Login form not found
+2025-11-30 03:41:30 | WARNING  | Attempt 1/3 failed: Login failed
+2025-11-30 03:41:30 | INFO     | Retrying in 10 seconds...
+2025-11-30 03:41:40 | INFO     | Attempting login for: user1@email.com
+2025-11-30 03:41:41 | DEBUG    | Waiting 2.6 seconds...
+2025-11-30 03:42:46 | ERROR    | Login form not found
+2025-11-30 03:42:46 | WARNING  | Attempt 2/3 failed: Login failed
+2025-11-30 03:42:46 | INFO     | Retrying in 10 seconds...
+2025-11-30 03:42:56 | INFO     | Attempting login for: user1@email.com
+2025-11-30 03:42:57 | DEBUG    | Waiting 3.0 seconds...
+2025-11-30 03:44:02 | ERROR    | Login form not found
+2025-11-30 03:44:02 | WARNING  | Attempt 3/3 failed: Login failed
+2025-11-30 03:44:02 | ERROR    | User: user1@email.com | Lokasi: Lokasi A | Error: Login failed
+2025-11-30 03:44:02 | DEBUG    | Waiting 5.2 seconds...
+2025-11-30 03:44:10 | INFO     | ============================================================
+2025-11-30 03:44:10 | INFO     | SUMMARY HASIL REGISTRASI ANTRIAN
+2025-11-30 03:44:10 | INFO     | ============================================================
+2025-11-30 03:44:10 | INFO     | Total Percobaan  : 1
+2025-11-30 03:44:10 | INFO     | Berhasil         : 0
+2025-11-30 03:44:10 | INFO     | Gagal            : 1
+2025-11-30 03:44:10 | INFO     | Success Rate     : 0.0%
+2025-11-30 03:44:10 | INFO     | ============================================================
+2025-11-30 03:44:10 | INFO     | DAFTAR GAGAL:
+2025-11-30 03:44:10 | INFO     |   - user1@email.com @ Lokasi A | Error: Login failed
+2025-11-30 03:44:10 | INFO     | ============================================================

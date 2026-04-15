@@ -1,0 +1,41 @@
+{
+  "target_url": "https://example.com/antrian",
+  "captcha_service": {
+    "provider": "2captcha",
+    "api_key": "YOUR_2CAPTCHA_API_KEY",
+    "enabled": false
+  },
+  "settings": {
+    "headless": false,
+    "random_delay_min": 1.5,
+    "random_delay_max": 4,
+    "max_retries": 3,
+    "retry_delay": 10,
+    "timeout": 30,
+    "ban_wait_time": 300,
+    "health_check_retries": 6,
+    "health_check_backoff_initial": 5,
+    "opening_wait_timeout": 3600
+  },
+  "user_agents": [
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  ],
+  "users": [
+    {
+      "username": "user1@example.com",
+      "password": "password1",
+      "enabled": true,
+      "proxy": null
+    }
+  ],
+  "target_locations": [
+    {
+      "name": "Lokasi A",
+      "selector_value": "lokasi_a",
+      "preferred_time": "08:00",
+      "opening_hours": {"start": "08:00", "end": "15:00"},
+      "enabled": true
+    }
+  ]
+}
